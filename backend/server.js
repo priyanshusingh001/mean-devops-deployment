@@ -1,7 +1,12 @@
 const express = require("express");
-//const cors = require("cors");
+const cors = require("cors");
 
 const app = express();
+
+// ✅ Enable CORS
+app.use(cors({
+  origin: "http://localhost:4200"
+}));
 
 // parse requests of content-type - application/json
 app.use(express.json());
